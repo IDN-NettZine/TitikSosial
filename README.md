@@ -69,7 +69,7 @@ Measure: `jumlah_akun` dan `rata_rata_durasi_penggunaan`.
 
 HTML, CSS, JavaScript, [Three.js](https://threejs.org/), Tableau, dan Tableau Prep. Peta memakai data [world-atlas](https://github.com/topojson/world-atlas) (Natural Earth). Font: Ubuntu dan Instrument Sans.
 
-## Tim (Kelompok 11, 2 TI D)
+## Tim 
 
 | Nama | NIM |
 |---|---|
