@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+
 <div align="center">
 
 # TitikSosial
@@ -23,18 +24,18 @@ Website visualisasi data untuk proyek mata kuliah **Data Warehouse** — mengana
 
 ## ✨ Fitur Utama
 
-| Halaman | Deskripsi |
-| :--- | :--- |
-| **Beranda** | 10.000 titik 3D (*satu titik = satu akun*) yang menyusun diri saat di-scroll, grafik ringkas, dan simulasi **jam 24 jam** untuk rata-rata pemakaian harian per platform. |
-| **Dashboard** | Adaptasi dari tiga dashboard Tableau (*jumlah akun*, *rata-rata durasi*, *total & proporsi*) lengkap dengan hover tooltip, **cross-filter**, dan peta dunia interaktif yang bisa di-zoom. |
-| **Analisis** | Temuan utama, interpretasi statistik, dan *insight* dari setiap visualisasi yang dihitung langsung dari hasil ETL. |
-| **Tentang Proyek** | Skema bintang interaktif, dokumentasi alur ETL, sembilan langkah Kimball, serta profil tim pengembang. |
+| Halaman            | Deskripsi                                                                                                                                                                                 |
+| :----------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Beranda**        | 10.000 titik 3D (_satu titik = satu akun_) yang menyusun diri saat di-scroll, grafik ringkas, dan simulasi **jam 24 jam** untuk rata-rata pemakaian harian per platform.                  |
+| **Dashboard**      | Adaptasi dari tiga dashboard Tableau (_jumlah akun_, _rata-rata durasi_, _total & proporsi_) lengkap dengan hover tooltip, **cross-filter**, dan peta dunia interaktif yang bisa di-zoom. |
+| **Analisis**       | Temuan utama, interpretasi statistik, dan _insight_ dari setiap visualisasi yang dihitung langsung dari hasil ETL.                                                                        |
+| **Tentang Proyek** | Skema bintang interaktif, dokumentasi alur ETL, sembilan langkah Kimball, serta profil tim pengembang.                                                                                    |
 
 ---
 
 ## 🚀 Cara Menjalankan
 
-Tidak perlu instalasi *package*, server lokal, maupun koneksi internet — semua aset dan font sudah tertanam secara lokal.
+Tidak perlu instalasi _package_, server lokal, maupun koneksi internet — semua aset dan font sudah tertanam secara lokal.
 
 ```bash
 # 1. Clone repository
@@ -50,10 +51,10 @@ git clone [https://github.com/username/titiksosial.git](https://github.com/usern
 - **Rata-rata durasi:** `152,2 menit` per hari.
 - **Pemilik platform terbanyak:** **Meta** dengan `2.857` akun (mencakup 4 platform sekaligus).
 - **Status verifikasi:** `49,9%` terverifikasi (praktis seimbang 50:50).
-- **Uji statistik:** Perbedaan rata-rata durasi antar platform, negara, status, dan tahun bergabung **tidak signifikan secara statistik** (ANOVA, *p* > 0,05).
+- **Uji statistik:** Perbedaan rata-rata durasi antar platform, negara, status, dan tahun bergabung **tidak signifikan secara statistik** (ANOVA, _p_ > 0,05).
 
 > [!NOTE]
-> Durasi harian tersebar merata dari **5 sampai 300 menit**, pola yang khas pada data sintetis. Hasil visualisasi di proyek ini ditujukan untuk mendemonstrasikan arsitektur *Data Warehouse*, bukan merepresentasikan perilaku pengguna media sosial di dunia nyata.
+> Durasi harian tersebar merata dari **5 sampai 300 menit**, pola yang khas pada data sintetis. Hasil visualisasi di proyek ini ditujukan untuk mendemonstrasikan arsitektur _Data Warehouse_, bukan merepresentasikan perilaku pengguna media sosial di dunia nyata.
 
 ---
 
@@ -71,15 +72,15 @@ Sumber data: [**umaradnaan/Social_Media_Users**](https://huggingface.co/datasets
 
 <br>
 
-| Kolom | Keterangan |
-| :--- | :--- |
-| `Platform` | Nama platform (14 platform) |
-| `Owner` | Pemilik platform (11 entitas) |
-| `Primary Usage` | Penggunaan utama platform |
-| `Country` | Negara atau wilayah (243 nama) |
+| Kolom                    | Keterangan                           |
+| :----------------------- | :----------------------------------- |
+| `Platform`               | Nama platform (14 platform)          |
+| `Owner`                  | Pemilik platform (11 entitas)        |
+| `Primary Usage`          | Penggunaan utama platform            |
+| `Country`                | Negara atau wilayah (243 nama)       |
 | `Daily Time Spent (min)` | Durasi pemakaian harian, dalam menit |
-| `Verified Account` | Status centang (`Yes` / `No`) |
-| `Date Joined` | Rentang Mei 2015 sampai Mei 2025 |
+| `Verified Account`       | Status centang (`Yes` / `No`)        |
+| `Date Joined`            | Rentang Mei 2015 sampai Mei 2025     |
 
 </details>
 
@@ -133,14 +134,16 @@ Tidak perlu instalasi, server, atau internet.
 <summary>Lihat struktur folder</summary>
 
 ```
->>>>>>> 30b131d (tambah readme)
-.
-├── index.html
-├── css/
-│   ├── style.css
-<<<<<<< HEAD
-│   └── fonts.css        # Font ditanam agar berjalan offline
-└── js/
+
+> > > > > > > 30b131d (tambah readme)
+> > > > > > > .
+> > > > > > > ├── index.html
+> > > > > > > ├── css/
+> > > > > > > │ ├── style.css
+> > > > > > > <<<<<<< HEAD
+> > > > > > > │ └── fonts.css # Font ditanam agar berjalan offline
+> > > > > > > └── js/
+
     ├── data.js          # 10.000 baris hasil ETL
     ├── geo.js           # Bentuk peta dan koordinat negara
     ├── core.js          # Agregasi, tooltip, dan utilitas bersama
@@ -148,6 +151,7 @@ Tidak perlu instalasi, server, atau internet.
     ├── dash.js          # Dashboard dan logic cross-filter
     ├── pages.js         # Analisis, tentang proyek, dan router
     └── three.min.js     # Library Three.js
+
 ```
 
 ---
@@ -162,14 +166,14 @@ Tidak perlu instalasi, server, atau internet.
 
 ## 👥 Tim Pengembang
 
-Proyek Mata Kuliah **Data Warehouse** — Kelompok 11, Kelas 2 TI D (Politeknik Caltex Riau)
+Proyek Mata Kuliah **Data Warehouse**
 
 | Nama | NIM |
 | :--- | :--- |
 | **Rangga Surya Pratama** | `2555301165` |
 | **Ryan Bayu Anugrah** | `2555301177` |
 
-**Dosen Pengampu:** Mutia Sari Zulvi, S.S.T., M.M.S.I  
+**Dosen Pengampu:** Mutia Sari Zulvi, S.S.T., M.M.S.I
 **AIL:** Asmawati, S.Tr.Kom
 =======
 │   └── fonts.css        # font ditanam agar bisa offline
@@ -189,15 +193,15 @@ Proyek Mata Kuliah **Data Warehouse** — Kelompok 11, Kelas 2 TI D (Politeknik 
 
 Sumber: [umaradnaan/Social_Media_Users](https://huggingface.co/datasets/umaradnaan/Social_Media_Users) di Hugging Face.
 
-| Kolom | Keterangan |
-|---|---|
-| Platform | Nama platform (14) |
-| Owner | Pemilik platform (11) |
-| Primary Usage | Penggunaan utama |
-| Country | Negara atau wilayah (243 nama) |
+| Kolom                  | Keterangan                           |
+| ---------------------- | ------------------------------------ |
+| Platform               | Nama platform (14)                   |
+| Owner                  | Pemilik platform (11)                |
+| Primary Usage          | Penggunaan utama                     |
+| Country                | Negara atau wilayah (243 nama)       |
 | Daily Time Spent (min) | Durasi pemakaian harian, dalam menit |
-| Verified Account | Yes atau No |
-| Date Joined | Mei 2015 sampai Mei 2025 |
+| Verified Account       | Yes atau No                          |
+| Date Joined            | Mei 2015 sampai Mei 2025             |
 
 ### Alur ETL (Tableau Prep)
 
@@ -259,12 +263,13 @@ Measure: `jumlah_akun` dan `rata_rata_durasi_penggunaan`.
 
 HTML, CSS, JavaScript, [Three.js](https://threejs.org/), Tableau, dan Tableau Prep. Peta memakai data [world-atlas](https://github.com/topojson/world-atlas) (Natural Earth). Font: Ubuntu dan Instrument Sans.
 
-## Tim (Kelompok 11, 2 TI D)
+## Tim
 
-| Nama | NIM |
-|---|---|
+| Nama                 | NIM        |
+| -------------------- | ---------- |
 | Rangga Surya Pratama | 2555301165 |
-| Ryan Bayu Anugrah | 2555301177 |
+| Ryan Bayu Anugrah    | 2555301177 |
 
 Dosen pengampu: Mutia Sari Zulvi, S.S.T., M.M.S.I · AIL: Asmawati, S.Tr.Kom
->>>>>>> 30b131d (tambah readme)
+
+> > > > > > > 30b131d (tambah readme)
